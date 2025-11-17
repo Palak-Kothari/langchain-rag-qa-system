@@ -1,0 +1,1 @@
+The bias-variance tradeoff balances model simplicity and complexity. High bias leads to underfitting; high variance leads to overfitting.

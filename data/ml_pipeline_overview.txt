@@ -1,0 +1,1 @@
+An ML pipeline includes data collection, cleaning, feature engineering, model training, tuning, evaluation, and deployment. Tools like MLflow and Airflow help automate workflows.

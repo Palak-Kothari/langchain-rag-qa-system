@@ -1,0 +1,1 @@
+Logistic Regression is a classification algorithm used when the target is categorical. It predicts probabilities using the sigmoid function and is widely used for binary classification tasks.

@@ -1,0 +1,1 @@
+Unsupervised learning deals with unlabeled data. The model discovers hidden patterns or structure without predefined outputs. Common unsupervised tasks include clustering, dimensionality reduction, and anomaly detection. Algorithms include K-means, DBSCAN, and PCA.

@@ -1,0 +1,1 @@
+Reinforcement learning (RL) involves an agent interacting with an environment to achieve a goal. The agent receives rewards or penalties based on its actions and learns to maximize cumulative reward. RL is used in robotics, gaming, trading, and self-driving systems.

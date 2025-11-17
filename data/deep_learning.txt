@@ -1,0 +1,1 @@
+Deep Learning uses multi-layer neural networks to automatically learn hierarchical representations. It powers image recognition, speech, and large language models.

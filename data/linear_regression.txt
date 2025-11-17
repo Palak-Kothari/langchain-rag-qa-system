@@ -1,0 +1,1 @@
+Linear Regression models the relationship between one or more features and a continuous target by fitting a linear equation. It minimizes the Mean Squared Error (MSE). It is simple, interpretable, and widely used.

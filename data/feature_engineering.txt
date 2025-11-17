@@ -1,0 +1,1 @@
+Feature engineering transforms raw data into meaningful inputs through scaling, encoding, and domain-specific features.

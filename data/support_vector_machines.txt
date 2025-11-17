@@ -1,0 +1,1 @@
+Support Vector Machines (SVMs) find a hyperplane that best separates classes. They maximize the margin and support kernels for non-linear classification.

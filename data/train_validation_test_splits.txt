@@ -1,0 +1,1 @@
+Datasets are split into training, validation, and test sets to evaluate performance fairly. Common splits include 70-15-15 or 80-10-10.

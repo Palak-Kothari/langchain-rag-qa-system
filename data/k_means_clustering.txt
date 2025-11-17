@@ -1,0 +1,1 @@
+K-Means clustering partitions data into K clusters by assigning points to the nearest cluster center and updating centers iteratively.

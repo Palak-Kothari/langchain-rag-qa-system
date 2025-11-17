@@ -1,0 +1,1 @@
+Regression metrics include MSE, MAE, RMSE, and R². These measure prediction error and model fit.

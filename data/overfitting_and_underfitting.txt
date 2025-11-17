@@ -1,0 +1,1 @@
+Overfitting happens when the model memorizes noise. Underfitting happens when the model is too simple. Regularization, dropout, and more data help mitigate these issues.

@@ -1,0 +1,1 @@
+Decision trees split data into branches based on feature values, forming a flowchart-like structure. They handle non-linear relationships but can overfit without pruning.

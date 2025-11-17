@@ -1,0 +1,1 @@
+Random Forest is an ensemble method that builds multiple decision trees and combines their outputs. It improves robustness and reduces overfitting.

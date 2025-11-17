@@ -1,0 +1,1 @@
+Supervised learning is a type of ML where the model learns from labeled data. Each training example includes an input and a correct output. Supervised learning is used for tasks such as classification (predicting categories) and regression (predicting continuous values). Examples include spam detection, predicting house prices, and diagnosing diseases from medical images.
