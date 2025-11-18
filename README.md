@@ -72,22 +72,6 @@ assignmnet/
 
 ## Usage
 
-### Jupyter Notebook (Recommended)
-
-Open and run the interactive notebook:
-```bash
-jupyter notebook rag_demo.ipynb
-# or
-jupyter lab rag_demo.ipynb
-```
-
-The notebook provides:
-- Step-by-step setup
-- Example questions with outputs
-- Follow-up question demonstrations
-- Easy-to-modify cells for your own questions
-- Visual output with formatted answers and sources
-
 ### CLI Interface (Primary)
 
 **Interactive mode** (recommended):
@@ -113,7 +97,7 @@ python cli.py --rebuild-index --model openai
 
 **Follow-up Questions**: In interactive mode, the system maintains conversation context. You can ask follow-up questions like "Tell me more about that" or "What are the types?". Type `clear` to reset conversation memory.
 
-### Streamlit Web UI (Nice-to-have)
+### Streamlit Web UI
 
 Launch the web interface:
 ```bash
